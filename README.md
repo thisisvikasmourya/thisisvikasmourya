@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Vikas Mourya — Crafting the Web, One Experience at a Time https://we.tl/t-tTMbvcBavz3hg54o  ⚡
+# 👋 Hey, I'm Vikas Mourya — Crafting the Web, One Experience at a Time ⚡
 
 Welcome to my corner of the internet!  
 I’m a **Full Stack Developer** who loves building powerful, scalable, and user-focused web applications.  
