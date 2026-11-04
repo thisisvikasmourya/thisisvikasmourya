@@ -1,99 +1,51 @@
-# 👋 Hey, I'm Vikas Mourya — Crafting the Web, One Experience at a Time ⚡
+# Hi, I'm Vikas Mourya 👋
 
-Welcome to my corner of the internet!  
-I’m a **Full Stack Developer** who loves building powerful, scalable, and user-focused web applications.  
-From enterprise platforms to AI-driven products, I turn complex ideas into beautiful digital experiences that work — fast, reliable, and impactful.
+**Full-stack developer and founder of [Arrowway](https://arrowway.online).** I build products end to end: mobile and desktop apps, backends, and AI tools that run locally.
 
----
-
-## 🚀 Featured Projects
-
-### 🗂️ DMS — Document Management System (by DMACQ)
-**DMS** is an enterprise-grade document management system developed for [DMACQ](https://dmacq.com).  
-Built with **Next.js**, **Redux**, and **Node.js**, it streamlines how organizations store, manage, and share digital documents.  
-
-From document versioning to access control and real-time collaboration, DMS brings structure and efficiency to enterprise document workflows.  
-🧠 Secure, scalable, and smart — built to power digital transformation.
-
-🔗 Explore: [dmacq.com](https://dmacq.com)
+`Flutter` · `TypeScript` · `Next.js` · `React` · `Node.js` · `Go` · `Python` · `PostgreSQL` · `Redis` · `Kafka` · `Docker` · `Kubernetes` · `Local LLMs (Ollama, Gemma, Whisper)`
 
 ---
 
-### 🧠 Resumaize — AI Resume Analyzer
-**[Resumaize](https://resumaize.com)** is an AI-powered platform that helps both **candidates** and **companies** make better hiring decisions.  
-It intelligently analyzes resumes, assigns a **resume score**, and offers data-driven insights to match the right talent with the right opportunity.  
+## 🚀 Building now: Focus by Arrowway
 
-Built using **Next.js**, **React Query**, and **Node.js**, it delivers real-time analytics, ATS optimization, and smart dashboards — all wrapped in a modern, intuitive interface.  
-🎯 Designed to empower career growth and hiring precision.
+**[Focus](https://arrowway.online/focus)** is an app blocker with brain training. It blocks distracting apps and websites during focus sessions, and keeps people coming back with brain games, XP and streaks.
 
-🔗 Visit: [resumaize.com](https://resumaize.com)
-
----
-
-### ✨ Dijitization Magic — Digital Adoption Platform
-**Dijitization** is where productivity meets innovation.  
-It combines a **browser extension** and **web dashboard** to guide users through applications, automate onboarding, and improve digital adoption.  
-
-Built with **Next.js**, **Node.js**, and **Socket.io**, it delivers live collaboration, chat support, and workflow automation — redefining user engagement for modern enterprises.  
-💡 A smarter way to connect people and processes.
-
-🔮 Experience: [dijitization.com](https://dijitization.com/)
+- 📱 **Android**: [early access on Google Play](https://play.google.com/apps/testing/com.mindfocuslock.app)
+- 💻 **Windows, Mac and Linux**: [download](https://arrowway.online/focus) ([installers](https://github.com/thisisvikasmourya/focus-downloads/releases/tag/desktop))
+- 🧩 Strict sessions, schedules, daily limits, one account across devices
+- 🛠️ One Flutter codebase with native blocking on each platform (Kotlin, C++, Swift), a Fastify + Prisma + PostgreSQL backend, and a Next.js website
 
 ---
 
-### 💻 DevLine — Developer Workflow Platform
-**DevLine** is a developer productivity tool built with **Next.js**, **React.js**, and **GraphQL**.  
-It provides a structured workspace where developers can plan, organize, and visualize their coding journey.  
+## 🧠 AI projects
 
-From project tracking to code insights, DevLine helps turn chaos into clarity — because every great product starts with great organization.  
-⚙️ Simple. Efficient. Developer-friendly.
+| Project | What it does | Stack |
+|---|---|---|
+| [gemma-vision-ai-](https://github.com/thisisvikasmourya/gemma-vision-ai-) | Understands a video fully on your own machine: transcribes the speech and describes what's on screen | Python, Gemma 4 (Ollama), whisper.cpp |
+| [AI-Video-Reels-Shorts-Creator-](https://github.com/thisisvikasmourya/AI-Video-Reels-Shorts-Creator-) | Turns long videos into 9:16 Reels and Shorts with hook detection, face tracking and animated captions | Python, Ollama, Faster-Whisper |
+| [rag-pipeline](https://github.com/thisisvikasmourya/rag-pipeline) | Ask questions about your PDFs: chunking, embeddings, FAISS search, and answers grounded in your documents | Python, FAISS, Sentence Transformers |
+| [web-agent](https://github.com/thisisvikasmourya/web-agent) | Chat interface for an AI agent, talking to a Python FastAPI backend | Next.js, TypeScript |
+| [microsoft-agent](https://github.com/thisisvikasmourya/microsoft-agent) | A fully offline AI agent with custom tools | Python, Microsoft Agent Framework, Ollama |
 
-🔗 Try it: [devline.thisisvikasmourya.vercel.app](https://devline.thisisvikasmourya.vercel.app/)
+## ⚙️ Backend and systems
 
----
-
-### 💼 Digitech Ladder — Digital Service Company Website
-**Digitech Ladder** is a modern corporate website crafted to showcase digital transformation services with elegance and clarity.  
-It emphasizes performance, design, and storytelling — giving brands a strong online identity.  
-
-Built with **Next.js** and **TailwindCSS**, it’s optimized for speed, responsiveness, and SEO.  
-🌐 Professional. Polished. Purpose-driven.
-
-🔗 Explore: [digitechladder.com](https://www.digitechladder.com/)
-
----
-
-### 🌟 Moram Napu — Real Estate Platform
-**Moram Napu** is a sleek property rental platform designed for a smooth user experience.  
-With features like smart search, filtering, and responsive design, it simplifies property discovery for users and landlords alike.  
-
-Developed using **Next.js**, **API integrations**, and **TailwindCSS**, it combines functionality with aesthetics.  
-🏘️ Built for seamless navigation and effortless exploration.
-
-🔗 Visit: [moramnapu.com](https://www.moramnapu.com/)
+| Project | What it does | Stack |
+|---|---|---|
+| [devflow](https://github.com/thisisvikasmourya/devflow) | Project management platform built as 7 microservices behind an API gateway, with events and observability | Node.js, TypeScript, PostgreSQL, Redis, Redpanda/Kafka, Docker, Kubernetes |
+| [backend-ecommerce](https://github.com/thisisvikasmourya/backend-ecommerce) | Production-style e-commerce API: modular monolith, JWT with refresh rotation, background queues | Node.js, Express, TypeScript, Prisma, PostgreSQL, Redis, BullMQ |
+| [url-shortner-go](https://github.com/thisisvikasmourya/url-shortner-go) | URL shortener API: custom aliases, expiry, password-protected links and click stats | Go, PostgreSQL or Redis |
+| [url-shortner-react](https://github.com/thisisvikasmourya/url-shortner-react) | Short links, link-in-bio pages, QR codes and click analytics | Next.js, TypeScript |
+| [ag-grid-dashboard](https://github.com/thisisvikasmourya/ag-grid-dashboard) | Live-updating data dashboard ([demo](https://ag-grid-dashboard-iota.vercel.app)) | React, TypeScript, AG Grid, Vite |
 
 ---
 
-## 🌍 About Me
+## 💼 Work
 
-I believe great software isn’t just written — it’s **crafted**.  
-Every pixel, function, and line of code tells a story of problem-solving, innovation, and attention to detail.  
-
-💼 I specialize in:  
-**Next.js • React.js • Node.js • Express • MongoDB • TypeScript • Redux • REST APIs • WebSockets**
-
-🧠 What drives me:  
-Clean architecture, meaningful UI/UX, and building digital products that make an impact.
+- **DMS: Document Management System** at [DMACQ](https://dmacq.com). An enterprise platform for storing, versioning, sharing and controlling access to documents. Next.js, Redux, Node.js.
+- **Earlier products:** Resumaize (AI resume scoring for candidates and recruiters), Dijitization (browser extension and dashboard for digital adoption), DevLine (developer workflow tool), and the Digitech Ladder and Moram Napu websites.
 
 ---
 
-## 🤝 Let’s Build Something Amazing
-Whether it’s an enterprise system, a startup idea, or an AI-powered web app — I’m always excited to collaborate on meaningful projects that push boundaries.
+## 📫 Contact
 
-📫 **Let’s connect!**  
-**Portfolio:** [thisisvikasmourya.vercel.app](https://thisisvikasmourya.vercel.app)  
-**LinkedIn:** [linkedin.com/in/thisisvikasmourya](https://linkedin.com/in/thisisvikasmourya)
-
----
-
-🪄 *Crafted with passion by Vikas Mourya — transforming ideas into digital reality.*
+[LinkedIn](https://linkedin.com/in/thisisvikasmourya) · [arrowway.online](https://arrowway.online)
