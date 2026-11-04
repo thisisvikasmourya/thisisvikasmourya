@@ -1,6 +1,6 @@
 # Hi, I'm Vikas Mourya 👋
 
-**Full-stack developer and founder of [Arrowway](https://arrowway.online).** I build products end to end: mobile and desktop apps, backends, and AI tools that run locally.
+**Full-stack developer, building [Focus by Arrowway](https://arrowway.online/focus).** I build products end to end: mobile and desktop apps, backends, and AI tools that run locally.
 
 `Flutter` · `TypeScript` · `Next.js` · `React` · `Node.js` · `Go` · `Python` · `PostgreSQL` · `Redis` · `Kafka` · `Docker` · `Kubernetes` · `Local LLMs (Ollama, Gemma, Whisper)`
 
