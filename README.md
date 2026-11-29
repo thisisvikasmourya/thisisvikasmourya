@@ -10,7 +10,7 @@
 
 **[Focus](https://arrowway.online/focus)** is an app blocker with brain training. It blocks distracting apps and websites during focus sessions, and keeps you motivated with brain games, XP and streaks.
 
-- 📱 **Android:** [early access on Google Play](https://play.google.com/apps/testing/com.mindfocuslock.app) (Google sign-in required)
+- 📱 **Android:** [available on Google Play](https://play.google.com/apps/testing/com.mindfocuslock.app) (Google sign-in required)
 - 💻 **Windows, macOS and Linux:** [download](https://arrowway.online/focus) or get the [installers on GitHub](https://github.com/thisisvikasmourya/focus-downloads/releases/tag/desktop)
 - 🧩 **Features:** strict sessions, schedules, daily limits, and one account across devices
 - 🛠️ **Built with:** one Flutter codebase with native blocking on each platform (Kotlin, C++, Swift), a Fastify, Prisma and PostgreSQL backend, and a Next.js website
